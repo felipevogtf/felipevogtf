@@ -28,10 +28,10 @@ Selector de stickers y GIF para Windows 11. Se abre con `Win + Shift + .` y pega
 
 | Proyecto | Qué es | Hecho con |
 |---|---|---|
-| <img src="assets/icons/guitar-pick.svg" width="18" align="absmiddle" alt=""> [Guitar](https://github.com/felipevogtf/guitar) · [abrir](https://felipevogtf.github.io/guitar/) | Practicar guitarra con tablaturas de Guitar Pro, desde el navegador | Angular, alphaTab |
+| <img src="assets/icons/guitar-pick.svg" width="18" align="absmiddle" alt=""> [Guitar](https://github.com/felipevogtf/guitar) | Practicar guitarra con tablaturas de Guitar Pro, desde el navegador | Angular, alphaTab |
 | <img src="assets/icons/device-speaker.svg" width="18" align="absmiddle" alt=""> [Z407 Remote Control](https://github.com/felipevogtf/z407-remote-control) | Control remoto Android para los altavoces Logitech Z407 por Bluetooth | Kotlin, Jetpack Compose |
-| <img src="assets/icons/planet.svg" width="18" align="absmiddle" alt=""> [Rick and Morty Hub](https://github.com/felipevogtf/rickandmorty-hub) · [abrir](https://felipevogtf.github.io/rickandmorty-hub/) | Explorador de personajes, con REST o GraphQL | Angular, Material |
-| <img src="assets/icons/masks-theater.svg" width="18" align="absmiddle" alt=""> [PersonaDex](https://github.com/felipevogtf/persona-dex) · [abrir](https://felipevogtf.github.io/persona-dex/) | Una Pokédex para Persona 5 Royal | Astro, React |
+| <img src="assets/icons/planet.svg" width="18" align="absmiddle" alt=""> [Rick and Morty Hub](https://github.com/felipevogtf/rickandmorty-hub) | Explorador de personajes, con REST o GraphQL | Angular, Material |
+| <img src="assets/icons/masks-theater.svg" width="18" align="absmiddle" alt=""> [PersonaDex](https://github.com/felipevogtf/persona-dex) | Una Pokédex para Persona 5 Royal | Astro, React |
 
 ## Tecnologías
 
