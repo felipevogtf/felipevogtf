@@ -19,7 +19,10 @@ Selector de stickers y GIF para Windows 11. Se abre con `Win + Shift + .` y pega
 
 <p>
 <a href="https://github.com/felipevogtf/stickypicky">
-  <img src="https://raw.githubusercontent.com/felipevogtf/stickypicky/main/docs/images/social-preview.png" alt="StickyPicky abierto en Windows 11" width="640">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stickypicky-dark.svg">
+    <img src="assets/stickypicky-light.svg" alt="StickyPicky, stickers y GIF para Windows 11" width="100%">
+  </picture>
 </a>
 </p>
 
