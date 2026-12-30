@@ -26,6 +26,19 @@ Selector de stickers y GIF para Windows 11. Se abre con `Win + Shift + .` y pega
 </a>
 </p>
 
+### <img src="assets/icons/screen-share.svg" width="22" align="absmiddle" alt=""> [PickyZone](https://github.com/felipevogtf/pickyzone)
+Comparte solo una parte de la pantalla en una llamada, pensado para monitores ultra anchos. Se abre con `Win + Shift + Z`.
+<br>`Rust` `Windows API`
+
+<p>
+<a href="https://github.com/felipevogtf/pickyzone">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pickyzone-dark.svg">
+    <img src="assets/pickyzone-light.svg" alt="PickyZone, comparte una parte de tu pantalla en Windows 11" width="100%">
+  </picture>
+</a>
+</p>
+
 | Proyecto | Qué es | Hecho con |
 |---|---|---|
 | <img src="assets/icons/guitar-pick.svg" width="18" align="absmiddle" alt=""> [Guitar](https://github.com/felipevogtf/guitar) | Practicar guitarra con tablaturas de Guitar Pro, desde el navegador | Angular, alphaTab |
